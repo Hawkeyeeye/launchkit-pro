@@ -1,0 +1,46 @@
+COMMERCIAL TEMPLATE LICENSE
+
+By purchasing this product, you are granted a non-exclusive license to use the template under the following terms:
+
+PERMITTED USE
+
+Starter License
+
+* Use in one production project for yourself or one client.
+* Modify the source code as needed for your project.
+* Deploy the finished application to production.
+
+Pro License
+
+* Use in multiple personal or business projects owned by you or your company.
+* Modify and deploy without limitation within your organization.
+
+Agency License
+
+* Use in unlimited client projects.
+* Modify and deploy for client work.
+
+RESTRICTIONS
+
+You may not:
+
+* Resell the template as a template, boilerplate, starter kit, UI kit, component library, or competing product.
+* Redistribute the source code publicly or privately.
+* Upload the source code to marketplaces, repositories, or file-sharing platforms for redistribution.
+* Claim authorship of the original template.
+
+OWNERSHIP
+
+The original template and all associated intellectual property remain the property of the seller. Purchasing a license grants usage rights only and does not transfer ownership.
+
+SUPPORT
+
+Support and updates are provided according to the plan purchased and any support terms listed on the product page.
+
+REFUNDS
+
+Due to the digital nature of this product, refunds are generally not provided after download except where required by applicable law.
+
+DISCLAIMER
+
+This product is provided "as is" without warranties of any kind. The seller is not liable for any damages, losses, security issues, or business interruptions resulting from the use of this product.
